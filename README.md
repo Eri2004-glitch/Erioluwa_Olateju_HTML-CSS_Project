@@ -1,4 +1,4 @@
-# What I Learned About CSS Float and Grid
+# What I Learnt About CSS Float and Grid
 
 
 As I continued learning CSS, I have come across different properties that can be used to arrange and position elements on a webpage. Two of the topics I recently learned about are CSS Float and CSS Grid. Before learning about them, I mostly saw CSS as a way of changing the appearance of a webpage, such as colours, fonts, sizes, margins and backgrounds. After learning about Float and Grid, I now understand that CSS can also be used to control the layout and position of different elements on a webpage.
